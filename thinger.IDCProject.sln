@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33516.290
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "thinger.PropertyExtApp", "thinger.PropertyExtApp\thinger.PropertyExtApp.csproj", "{B29A11FD-7572-4C14-B086-5BC138046F7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "thinger.MyControlLib", "thinger.MyControlLib\thinger.MyControlLib.csproj", "{A9DEF98B-F085-426B-B9A3-8BAADAD23E4F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "thinger.IDCProject", "thinger.IDCProject\thinger.IDCProject.csproj", "{05D1587D-A427-413B-83B4-6457D99B119C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1.业务属性", "1.业务属性", "{FD0C96A5-DAEC-4824-AA56-2EAF7A2C5032}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2.用户自定义控件", "2.用户自定义控件", "{D9D1162A-2CED-49B1-A91A-C56B2109608B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3.IDC主程序", "3.IDC主程序", "{2973CE77-8D72-4A14-BF45-BBE8B609C5FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B29A11FD-7572-4C14-B086-5BC138046F7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B29A11FD-7572-4C14-B086-5BC138046F7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B29A11FD-7572-4C14-B086-5BC138046F7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B29A11FD-7572-4C14-B086-5BC138046F7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9DEF98B-F085-426B-B9A3-8BAADAD23E4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9DEF98B-F085-426B-B9A3-8BAADAD23E4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9DEF98B-F085-426B-B9A3-8BAADAD23E4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9DEF98B-F085-426B-B9A3-8BAADAD23E4F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05D1587D-A427-413B-83B4-6457D99B119C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05D1587D-A427-413B-83B4-6457D99B119C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05D1587D-A427-413B-83B4-6457D99B119C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05D1587D-A427-413B-83B4-6457D99B119C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B29A11FD-7572-4C14-B086-5BC138046F7D} = {FD0C96A5-DAEC-4824-AA56-2EAF7A2C5032}
+		{A9DEF98B-F085-426B-B9A3-8BAADAD23E4F} = {D9D1162A-2CED-49B1-A91A-C56B2109608B}
+		{05D1587D-A427-413B-83B4-6457D99B119C} = {2973CE77-8D72-4A14-BF45-BBE8B609C5FF}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56B24BBC-DFDA-41A7-85A9-BF37913E4B28}
+	EndGlobalSection
+EndGlobal

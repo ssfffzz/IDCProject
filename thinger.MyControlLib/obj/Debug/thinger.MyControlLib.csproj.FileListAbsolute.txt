@@ -1,0 +1,10 @@
+D:\【新阁教育全3册课程资料V7.0612】CSharp上位机与通信实战\练习程序\thinger.IDCProject\thinger.MyControlLib\bin\Debug\thinger.MyControlLib.dll
+D:\【新阁教育全3册课程资料V7.0612】CSharp上位机与通信实战\练习程序\thinger.IDCProject\thinger.MyControlLib\bin\Debug\thinger.MyControlLib.pdb
+D:\【新阁教育全3册课程资料V7.0612】CSharp上位机与通信实战\练习程序\thinger.IDCProject\thinger.MyControlLib\obj\Debug\thinger.MyControlLib.csproj.AssemblyReference.cache
+D:\【新阁教育全3册课程资料V7.0612】CSharp上位机与通信实战\练习程序\thinger.IDCProject\thinger.MyControlLib\obj\Debug\thinger.MyControlLib.basePump.resources
+D:\【新阁教育全3册课程资料V7.0612】CSharp上位机与通信实战\练习程序\thinger.IDCProject\thinger.MyControlLib\obj\Debug\thinger.MyControlLib.Properties.Resources.resources
+D:\【新阁教育全3册课程资料V7.0612】CSharp上位机与通信实战\练习程序\thinger.IDCProject\thinger.MyControlLib\obj\Debug\thinger.MyControlLib.csproj.GenerateResource.cache
+D:\【新阁教育全3册课程资料V7.0612】CSharp上位机与通信实战\练习程序\thinger.IDCProject\thinger.MyControlLib\obj\Debug\thinger.MyControlLib.csproj.CoreCompileInputs.cache
+D:\【新阁教育全3册课程资料V7.0612】CSharp上位机与通信实战\练习程序\thinger.IDCProject\thinger.MyControlLib\obj\Debug\thinger.MyControlLib.dll
+D:\【新阁教育全3册课程资料V7.0612】CSharp上位机与通信实战\练习程序\thinger.IDCProject\thinger.MyControlLib\obj\Debug\thinger.MyControlLib.pdb
+D:\【新阁教育全3册课程资料V7.0612】CSharp上位机与通信实战\练习程序\thinger.IDCProject\thinger.MyControlLib\obj\Debug\thinger.MyControlLib.ThingerIDCPump.resources
